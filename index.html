@@ -1,7 +1,191 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Nitin Kumar — digital support for small businesses."><title>Nitin Kumar | Digital Solutions</title><link rel="stylesheet" href="style.css"></head><body>
-<header><a class="brand" href="#home">NK.</a><nav><a href="#services">Services</a><a href="#work">Demo Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
-<main><section class="hero" id="home"><small>DIGITAL SUPPORT FOR SMALL BUSINESSES</small><h1>Practical digital solutions.<br><em>Built step by step.</em></h1><p>I'm Nitin Kumar, developing practical digital skills for small businesses, retailers and garment businesses.</p><a class="btn" href="#work">View demo projects</a> <a class="btn outline" href="#contact">Discuss a project</a><p class="note">Learning portfolio · demo projects · no paid client work claimed</p></section>
-<section id="services"><small>WHAT I’M DEVELOPING</small><h2>Services & capabilities</h2><div class="grid"><article><h3>Business spreadsheets</h3><p>Starter inventory, sales, expense, attendance and production-tracking sheets.</p></article><article><h3>E-commerce support</h3><p>Product data, titles, descriptions, size charts and catalogue preparation.</p></article><article><h3>Starter websites</h3><p>Simple business landing pages using HTML, CSS and JavaScript as skills develop.</p></article><article><h3>Digital design</h3><p>Basic promotional graphics and product catalogue layouts.</p></article></div></section>
-<section id="work" class="dark"><small>PRACTICE PROJECTS</small><h2>Demo portfolio</h2><p>Practice samples using fictional data.</p><div class="grid"><article><h3>FACTORY OS — Garment ERP Demo</h3><p>Interactive learning prototype for fabric stock, orders, lots, cutting, machine-wise production, labour, packing and dispatch. Uses demo data; not for live factory accounting.</p><a class="btn" href="factory-os.html">Open FACTORY OS Demo</a></article><article><h3>Inventory tracker</h3><p>Sample stock register with quantity and reorder status.</p><a href="samples/inventory-tracker.xlsx">Download sample sheet</a></article><article><h3>Garment product catalogue</h3><p>Sample layout for garment product details and variants.</p><a href="samples/product-catalogue-sample.pdf">View sample PDF</a></article></div></section>
-<section id="about"><small>ABOUT</small><h2>Learning by building</h2><p>I’m developing practical skills in business data management, e-commerce operations and web development. I’m especially interested in solving everyday problems for small retailers and garment businesses.</p><p class="pills">Google Sheets · Excel fundamentals · HTML/CSS learning · JavaScript learning · Python learning · Canva · GitHub basics</p></section>
-<section id="contact" class="contact"><small>PROJECT ENQUIRIES</small><h2>Have a business task in mind?</h2><p>Share the problem, expected result and deadline. I’ll confirm whether it fits my current skills before accepting.</p><p>For now, please contact me through a guardian-approved business contact channel.</p></section></main><footer>© <span id="year"></span> Nitin Kumar · Digital Solutions Learning Portfolio</footer><script src="script.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d19">
+<title>Nitin Kumar | Digital Solutions</title>
+<style>
+:root{--bg:#080d19;--card:#142238;--mint:#61e0bd;--text:#f3f6fc;--muted:#a8b4c8;--line:#ffffff18}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif;line-height:1.7}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1150px,92%);margin:auto}
+header{position:sticky;top:0;background:#080d19ed;backdrop-filter:blur(15px);border-bottom:1px solid var(--line);z-index:10}
+nav{height:75px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:23px;font-weight:900;letter-spacing:1px}
+.logo span{color:var(--mint)}
+.links{display:flex;gap:25px;align-items:center}
+.links a{color:var(--muted);font-size:14px}
+.links a:hover{color:var(--mint)}
+.hero{padding:100px 0 85px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.tag{color:var(--mint);font-size:12px;letter-spacing:3px;font-weight:bold}
+h1{font-size:clamp(43px,6vw,76px);line-height:1.08;letter-spacing:-3px;margin:22px 0}
+h1 span{color:var(--mint)}
+p{color:var(--muted)}
+.lead{font-size:18px;max-width:650px}
+.btn{display:inline-block;padding:13px 20px;border-radius:12px;font-weight:bold;margin:12px 8px 0 0}
+.primary{background:var(--mint);color:#07151a}
+.secondary{border:1px solid #ffffff44}
+.dashboard{background:linear-gradient(145deg,#172b45,#0e192b);border:1px solid var(--line);border-radius:25px;padding:25px;box-shadow:0 25px 65px #0007}
+.dashboard h3{margin-top:0}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.stat{background:#ffffff09;border:1px solid var(--line);padding:17px;border-radius:14px}
+.stat small{color:var(--muted)}
+.stat b{display:block;font-size:20px;margin-top:6px}
+section{padding:75px 0}
+.alt{background:#0d1626;border-block:1px solid #ffffff0b}
+.heading{margin-bottom:30px}
+.heading small{color:var(--mint);letter-spacing:3px;font-weight:bold}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.2;margin:8px 0}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:linear-gradient(145deg,#172941,#101a2b);border:1px solid var(--line);border-radius:19px;padding:23px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--mint)}
+.icon{width:48px;height:48px;border-radius:14px;background:#61e0bd18;display:grid;place-items:center;font-size:24px;margin-bottom:17px}
+.card h3{margin:0 0 8px}
+.card p{font-size:14px;margin-bottom:0}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;padding:35px;border:1px solid #61e0bd55;border-radius:25px;background:linear-gradient(130deg,#173b3b,#142239)}
+.feature h2{font-size:38px}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+.checks span{font-size:13px;color:#d8e5f2}
+.mock{background:#091321;border:1px solid var(--line);border-radius:18px;padding:20px}
+.stage{padding:12px;margin:9px 0;background:#ffffff0b;border-radius:9px;font-size:13px;display:flex;justify-content:space-between}
+.stage span{color:var(--mint)}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.about{display:grid;grid-template-columns:1fr 2fr;gap:25px}
+.aboutbox{background:var(--card);padding:25px;border-radius:18px;border:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.step{padding:20px;border:1px solid var(--line);border-radius:16px}
+.step b{color:var(--mint)}
+.contact{padding:35px;border-radius:22px;background:linear-gradient(110deg,#173c43,#14223a);display:flex;justify-content:space-between;align-items:center;gap:20px}
+footer{padding:28px 0;border-top:1px solid var(--line);color:#8996aa;font-size:13px}
+@media(max-width:850px){.hero-grid,.feature,.about{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr 1fr}}
+@media(max-width:580px){.links{gap:10px;flex-wrap:wrap;justify-content:flex-end}.links a{font-size:11px}.hero{padding:65px 0}.grid4,.projects,.steps{grid-template-columns:1fr}.feature{padding:22px}.checks{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}section{padding:55px 0}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<nav>
+<a class="logo" href="#home">NK<span>.</span></a>
+<div class="links">
+<a href="#services">Services</a>
+<a href="#factory">Factory OS</a>
+<a href="#work">Projects</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<div class="tag">DIGITAL SYSTEMS FOR GROWING BUSINESSES</div>
+<h1>Practical ideas.<br><span>Powerful systems.</span><br>Built step by step.</h1>
+<p class="lead">I'm Nitin Kumar, learning and building practical digital tools for small businesses, retailers and garment manufacturing workflows — with a focus on clarity, control and useful results.</p>
+<a class="btn primary" href="#factory">Explore Factory OS ↗</a>
+<a class="btn secondary" href="#work">View Projects</a>
+<p><small>LEARNING PORTFOLIO · DEMO PROJECTS · BUILDING IN PUBLIC</small></p>
+</div>
+<div class="dashboard">
+<h3>◈ Business Overview</h3>
+<div class="stats">
+<div class="stat"><small>Production</small><b>Tracking</b></div>
+<div class="stat"><small>Inventory</small><b>Control</b></div>
+<div class="stat"><small>Orders</small><b>Management</b></div>
+<div class="stat"><small>Reports</small><b>Insights</b></div>
+</div>
+<h3 style="margin-top:25px">▥ Workflow Activity</h3>
+<p>Operations · E-commerce · Manufacturing · Analytics</p>
+</div>
+</div>
+</section>
+
+<section class="alt" id="services">
+<div class="wrap">
+<div class="heading"><small>WHAT I'M DEVELOPING</small><h2>Services & Capabilities</h2><p>Practical digital support concepts for everyday business needs.</p></div>
+<div class="grid4">
+<div class="card"><div class="icon">▦</div><h3>Business Operations</h3><p>Inventory registers, expense tracking, work records and business reports.</p></div>
+<div class="card"><div class="icon">🛒</div><h3>E-commerce Support</h3><p>Product data, catalogue structure, titles, descriptions and size charts.</p></div>
+<div class="card"><div class="icon">▣</div><h3>Web Experiences</h3><p>Starter websites and responsive interfaces for products and services.</p></div>
+<div class="card"><div class="icon">✧</div><h3>Digital Design</h3><p>Promotional layouts, catalogue pages and visual presentation.</p></div>
+</div>
+</div>
+</section>
+
+<section id="factory">
+<div class="wrap">
+<div class="feature">
+<div>
+<div class="tag">FEATURED PROJECT · V1 DEMO</div>
+<h2>FACTORY OS<br><span style="color:var(--mint)">Garment ERP Concept</span></h2>
+<p>A learning prototype for tracking garment manufacturing — from fabric stock and lot cutting to machine-wise production, packing, dispatch and payment follow-up.</p>
+<div class="checks">
+<span>✓ Fabric Inventory</span><span>✓ Lot & Cutting</span>
+<span>✓ Machine Workflow</span><span>✓ Labour & Costing</span>
+<span>✓ Packing & Dispatch</span><span>✓ Party Payments</span>
+</div>
+<a class="btn primary" href="factory-os.html">Open FACTORY OS Demo ↗</a>
+<p><small>DEMO DATA ONLY · NOT FOR LIVE FACTORY ACCOUNTS</small></p>
+</div>
+<div class="mock">
+<h3>Production Workflow</h3>
+<div class="stage">01 · Singer <span>Stage 1</span></div>
+<div class="stage">02 · Overlock <span>Stage 2</span></div>
+<div class="stage">03 · Flat <span>Stage 3</span></div>
+<div class="stage">04 · Kansai <span>Stage 4</span></div>
+<div class="stage">05 · Dhaga / Nara <span>Stage 5</span></div>
+<div class="stage">06 · Press & Packing <span>Stage 6</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="work">
+<div class="wrap">
+<div class="heading"><small>PRACTICE PROJECTS</small><h2>Selected Demo Work</h2><p>Practical builds to practise business processes and structured data.</p></div>
+<div class="projects">
+<div class="card"><div class="icon">▤</div><h3>Inventory Tracker</h3><p>Sample stock register with opening stock, stock in, stock out and reorder status.</p><a href="samples/inventory-tracker.xlsx" style="color:var(--mint)">View Excel Sample ↗</a></div>
+<div class="card"><div class="icon">▧</div><h3>Garment Catalogue</h3><p>Sample track-pants product information, fabric, colour, size and pricing fields.</p><a href="samples/product-catalogue-sample.pdf" style="color:var(--mint)">View PDF Sample ↗</a></div>
+<div class="card"><div class="icon">▥</div><h3>FACTORY OS</h3><p>Garment manufacturing ERP learning prototype and workflow concepts.</p><a href="factory-os.html" style="color:var(--mint)">Explore ERP Demo ↗</a></div>
+</div>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap">
+<div class="heading"><small>ABOUT THE BUILDER</small><h2>Learning Through Real Workflows</h2></div>
+<div class="about">
+<div class="aboutbox"><div class="icon">👤</div><h3>Nitin Kumar</h3><p>Building practical digital skills by studying business operations, manufacturing workflows and e-commerce processes.</p></div>
+<div>
+<div class="steps">
+<div class="step"><b>01 · Understand</b><p>Study how a real business process works.</p></div>
+<div class="step"><b>02 · Structure</b><p>Turn the process into clear records and reports.</p></div>
+<div class="step"><b>03 · Build</b><p>Create a demo, test it and improve it.</p></div>
+</div>
+<p>This is a learning portfolio. Projects are demonstrations and do not represent paid client work or production-ready software.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt" id="contact">
+<div class="wrap">
+<div class="contact">
+<div><div class="tag">HAVE A PROJECT IDEA?</div><h2>Let's build something useful.</h2><p>For enquiries, use a business contact channel approved for public sharing.</p></div>
+<a class="btn primary" href="https://github.com/Nitin251203" target="_blank" rel="noopener">View GitHub Profile ↗</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Nitin Kumar · Learning Portfolio</div></footer>
+</body>
+</html>
